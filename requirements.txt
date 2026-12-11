@@ -1,0 +1,10 @@
+torch==2.11.*
+transformers==5.20.*
+scikit-learn
+pandas
+numpy
+scipy
+matplotlib
+seaborn
+sentencepiece
+tokenizers
